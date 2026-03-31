@@ -1,7 +1,7 @@
 package lzstring;
 
 #if js
-import js.html.Uint8Array as UInt8Array;
+import js.lib.Uint8Array as UInt8Array;
 #else
 import haxe.io.UInt8Array;
 #end
